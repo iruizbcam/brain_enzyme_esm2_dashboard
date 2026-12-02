@@ -1,0 +1,16 @@
+streamlit
+altair
+pandas
+numpy
+numexpr
+joblib
+scikit-learn==1.6.1
+scikit-multilearn
+sktime
+levenshtein
+scipy
+tqdm
+biopython
+numba
+torch
+transformers
